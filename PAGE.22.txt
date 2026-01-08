@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>She Said Yes 💕</title>
+
+<style>
+ body{
+   font-family:'Poppins',Arial;
+   background:linear-gradient(135deg,#4a00e0,#8e2de2,#c77dff);
+   color:white;margin:0;padding:26px 16px;text-align:center;
+ }
+ .card{
+   max-width:900px;margin:auto;
+   background:#ffffff14;border-radius:18px;
+   padding:22px;backdrop-filter:blur(8px);
+ }
+ h1{font-size:34px;margin-bottom:10px;}
+ p{opacity:.9}
+
+ .spotify{margin:18px auto;max-width:420px;}
+
+ .love-letter{
+   margin-top:18px;text-align:left;
+   background:#ffffff18;border-radius:14px;
+   padding:16px;
+ }
+ .love-letter h2{margin:4px 0 6px 0;}
+ .love-letter p{
+   line-height:1.6;font-size:15px;
+ }
+
+ .gallery-box{
+   margin-top:18px;border:2px dashed #ffffff70;
+   border-radius:14px;padding:18px;
+ }
+
+ .photos{
+   display:flex;flex-wrap:wrap;gap:10px;
+   justify-content:center;margin-top:6px;
+ }
+ .photos img{
+   width:140px;height:140px;object-fit:cover;border-radius:14px;
+ }
+
+ @media(max-width:600px){
+   h1{font-size:26px;}
+   .photos img{width:110px;height:110px;}
+ }
+</style>
+</head>
+
+<body>
+<div class="card">
+  <h1>She said YES 😍</h1>
+  <p>Let this song play for us…</p>
+
+  <div class="spotify">
+    <iframe style="border-radius:12px"
+      src="https://open.spotify.com/embed/track/1jzDzZWeSDBg5fhNc3tczV"
+      width="100%" height="152" frameborder="0"
+      allow="autoplay; clipboard-write; encrypted-media">
+    </iframe>
+  </div>
+
+  <!-- 💌 Editable Love Letter Section -->
+  <div class="love-letter">
+    <h2>💌 A Letter For You</h2>
+    <p>
+      Sasha, from the moment I met you, everything felt different — softer,
+      warmer, happier. You make my days brighter and my world better just by
+      being in it. I want to grow with you, laugh with you, and create memories
+      that we’ll never forget. Thank you for saying yes 💖
+    </p>
+
+    <!-- You can freely edit the text above anytime -->
+  </div>
+
+  <div class="gallery-box">
+    <div>✨ Add your photos — put images in this folder and add tags below</div>
+
+    <div class="photos" id="gallery">
+      <!-- <img src="pic1.jpg"> -->
+      <!-- <img src="pic2.png"> -->
+    </div>
+  </div>
+</div>
+</body>
+</html>
